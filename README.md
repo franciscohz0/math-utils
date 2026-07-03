@@ -8,7 +8,7 @@ Add this to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-math-basics = "0.1.0"
+math-basics = "0.1.1"
 ```
 
 ## Functions
