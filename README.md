@@ -1,4 +1,4 @@
-# math-utils
+# math-basics
 
 A small Rust library with useful mathematical functions.
 
