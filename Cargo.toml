@@ -1,6 +1,10 @@
 [package]
 name = "math-utils"
 version = "0.1.0"
-edition = "2024"
-
-[dependencies]
+edition = "2026"
+license = "MIT"
+description = "A small math utilities library: factorial, permutations, combinations, Fibonacci, GCD/LCM and primality testing"
+repository = "https://github.com/tu_usuario/tu_repo"
+readme = "README.md"
+keywords = ["math", "factorial", "combinatorics"]
+categories = ["mathematics"]
