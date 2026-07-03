@@ -8,7 +8,7 @@ Add this to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-math_utils = "0.1.0"
+math-basics = "0.1.0"
 ```
 
 ## Functions
@@ -24,7 +24,7 @@ math_utils = "0.1.0"
 ## Examples
 
 ```rust
-use math_utils::math_utils::*;
+use math_basics::math_utils::*;
 
 fn main() {
     // Factorial

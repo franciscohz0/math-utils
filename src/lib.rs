@@ -1,8 +1,8 @@
 pub mod math_utils {
 
-    // Computes the factorial of x (x!), i.e. the product of all positive
-    // integers from 1 up to x. Returns an error if the result would
-    // overflow a u128 (x > 34).
+    /// Computes the factorial of x (x!), i.e. the product of all positive
+    /// integers from 1 up to x. Returns an error if the result would
+    /// overflow a u128 (x > 34).
     pub fn factorial(x: u128) -> Result<u128, &'static str> {
         // 34! is the largest factorial that fits into a u128
         if x > 34 {
@@ -19,8 +19,8 @@ pub mod math_utils {
         Ok(fact)
     }
 
-    // Permutations: P(n, r) = n! / (n - r)!
-    // How many ways to arrange r elements taken from a set of n
+    /// Permutations: P(n, r) = n! / (n - r)!
+    /// How many ways to arrange r elements taken from a set of n
     pub fn permutations(n: u128, r: u128) -> Result<u128, &'static str> {
         if r > n {
             return Err("r cannot be greater than n");
@@ -32,8 +32,8 @@ pub mod math_utils {
         Ok(n_fact / n_minus_r_fact)
     }
 
-    // Combinations: C(n, r) = n! / (r! * (n - r)!)
-    // How many ways to choose r elements from a set of n, order doesn't matter
+    /// Combinations: C(n, r) = n! / (r! * (n - r)!)
+    /// How many ways to choose r elements from a set of n, order doesn't matter
     pub fn combinations(n: u128, r: u128) -> Result<u128, &'static str> {
         if r > n {
             return Err("r cannot be greater than n");
@@ -46,8 +46,8 @@ pub mod math_utils {
         Ok(n_fact / (r_fact * n_minus_r_fact))
     }
 
-    // Returns the nth Fibonacci number (fib(0) = 0, fib(1) = 1)
-    // Iterative approach, avoids recursion overhead and stack issues
+    /// Returns the nth Fibonacci number (fib(0) = 0, fib(1) = 1)
+    /// Iterative approach, avoids recursion overhead and stack issues
     pub fn fibonacci(n: u128) -> u128 {
         if n == 0 {
             return 0;
@@ -64,7 +64,7 @@ pub mod math_utils {
         b
     }
 
-    // Greatest common divisor, using the Euclidean algorithm
+    /// Greatest common divisor, using the Euclidean algorithm
     pub fn gcd(a: u128, b: u128) -> u128 {
         if b == 0 {
             a
@@ -73,7 +73,7 @@ pub mod math_utils {
         }
     }
 
-    // Least common multiple, derived from gcd
+    /// Least common multiple, derived from gcd
     pub fn lcm(a: u128, b: u128) -> u128 {
         if a == 0 || b == 0 {
             return 0;
@@ -82,7 +82,7 @@ pub mod math_utils {
         (a / gcd(a, b)) * b
     }
 
-    // Checks if a number is prime
+    /// Checks if a number is prime
     pub fn is_prime(n: u128) -> bool {
         if n < 2 {
             return false;
